@@ -184,3 +184,33 @@ array.reduce((sum, student){
 Parameters boven, argumenten in aanroepen van functie (onder)
 
 Some functions produce a value, such as power and square, and some don’t, such as makeNoise, whose only result is a side effect. 
+
+Global scope (general) en function scope (functions oftwel local bindings; ze zijn alleen lokaal te gebruiken) en block scope (bijv. bij if else).
+
+Let en const are local bindings. Var kan wel eens lekken.
+
+JavaScript leest eerst de creation state en daarna de runtime state!
+1) Compile/creation state: var, function aanmaken
+2) Runtime state: values of variabele, function calls en assignments
+
+Nesting en scope
+var global = "hoogste niveau scope, bovenaan je js, hier kan je altijd bij en overal aanroepen";
+Wanneer dit in een functie staat, kun je deze er buiten niet aanroepen (zie een functie als gate-keeper -> function scope).
+Block scope geldt alleen voor var, die heeft toestemming om buiten de gate-keepers te gebruiken (bijv. in if statements)
+
+The set of bindings visible inside a block is determined by the place of that block in the program text. Each local scope can also see all the local scopes that contain it, and all scopes can see the global scope. This approach to binding visibility is called lexical scoping.
+
+A function value can do all the things that other values can do—you can use it in arbitrary expressions, not just call it. It is possible to store a function value in a new binding, pass it as an argument to a function, and so on. 
+
+HOISTED
+functions (en variabele) worden gehoisted, dus je kunt ze voordat (erboven) ze zijn aangemaakt al roepen
+
+Function declarations are not part of the regular top-to-bottom flow of control.
+
+```const power = (base, exponent) => {
+  let result = 1;
+  for (let count = 0; count < exponent; count++) {
+    result *= base;
+  }
+  return result;
+};
