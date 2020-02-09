@@ -189,7 +189,7 @@ Global scope (general) en function scope (functions oftwel local bindings; ze zi
 
 Let en const are local bindings. Var kan wel eens lekken.
 
-JavaScript leest eerst de creation state en daarna de runtime state!
+JavaScript leest eerst de creation state en daarna de runtime state! (CALL STACK)
 1) Compile/creation state: var, function aanmaken
 2) Runtime state: values of variabele, function calls en assignments
 
@@ -207,6 +207,8 @@ functions (en variabele) worden gehoisted, dus je kunt ze voordat (erboven) ze z
 
 Function declarations are not part of the regular top-to-bottom flow of control.
 
+Arrow functions
+
 ```const power = (base, exponent) => {
   let result = 1;
   for (let count = 0; count < exponent; count++) {
@@ -214,3 +216,36 @@ Function declarations are not part of the regular top-to-bottom flow of control.
   }
   return result;
 };
+
+
+```const square1 = (x) => { return x * x; };
+const square2 = x => x * x;
+
+
+## Dag 5
+
+### Promises
+Je kan niet zoveel callbacks gebruiken, dan wordt het chaos.  Daarom gebruik je een promise (het is een object!) Het is in een state
+States: pending, fulfilled, rejected
+
+Fetch is a function
+
+let promise = fetch (url);
+
+.then() (when its fullfilled)
+.catch() (when its rejected)
+
+fetch(var van een url).then(function).catch(gotError);
+
+of zo:
+
+fetch(urlVar)
+    .them(function(respons){
+       return data.json();
+    }).catch(function(error) {
+       console.log(error);
+    });
+
+
+Simpele maier: async & await keywords
+
