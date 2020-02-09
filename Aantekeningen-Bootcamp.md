@@ -164,3 +164,23 @@ markdown = voor read.me ``` of 4 spaties
 
 	italic = Writing in Markdown is _not_ that hard!
 	bold = I **will** complete these lessons!
+
+### Methods
+//methods (functie gedeclareerd in een object, dus onderdeel van iets anders)
+console.log(person.age);
+//console is het object, log is de method
+console.log(person.name.length);
+// .length is een method
+
+Je hebt ook de methods Filter, Map en Reduce. Bij .map kun je een nieuwe array aanmaken. Met .filter kun je alle waardes die true zijn (of false) selecteren en in een nieuwe array stoppen. Bij .reduce ga je zover tot je maar 1 waarde over houd (de winnaar van wielrennen bijvoorbeeld).
+
+```array.reduce((sum, student){
+}```
+
+
+## Dag 4
+
+### Functions (book)
+Parameters boven, argumenten in aanroepen van functie (onder)
+
+Some functions produce a value, such as power and square, and some don’t, such as makeNoise, whose only result is a side effect. 
